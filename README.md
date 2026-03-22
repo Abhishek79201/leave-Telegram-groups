@@ -176,6 +176,16 @@ The `wait` field tells you how many seconds to wait before retrying.
 
 ## 6. Connect to n8n
 
+### Import the Workflow
+
+A ready-to-use workflow is included in this repo:
+
+1. Open n8n
+2. Go to **Workflows** > **Import from File**
+3. Select `n8n-workflow.json` from this repo
+4. Update the URL in each HTTP Request node if your server isn't on `localhost:5005`
+5. Click **Execute Workflow**
+
 ### Option A: Leave All at Once
 
 | Node | Type | Config |
